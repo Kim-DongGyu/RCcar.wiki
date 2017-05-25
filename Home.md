@@ -13,7 +13,7 @@
 3. 다른 센서를 추가하여 다양한 기능 추가가 가능함
 
 
-https://gist.github.com/ihoneymon/652be052a0727ad59601
+
 
  
 
